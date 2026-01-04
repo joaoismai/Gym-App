@@ -3,7 +3,6 @@ package com.example.gymapp.presentation.plans
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.gymapp.data.repository.FirestorePlansRepository
-import com.example.gymapp.domain.model.PlanExercise
 import com.example.gymapp.domain.model.TrainingPlan
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
