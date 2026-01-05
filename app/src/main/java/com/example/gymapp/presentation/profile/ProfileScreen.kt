@@ -52,6 +52,8 @@ fun ProfileScreen(
         }
     }
 
+
+    //LOGOUT DO USER
     Scaffold(
         snackbarHost = { SnackbarHost(snackbarHostState) },
         topBar = {
@@ -64,9 +66,9 @@ fun ProfileScreen(
                 },
                 actions = {
                     IconButton(onClick = {
-                        FirebaseAuth.getInstance().signOut()
+                        FirebaseAuth.getInstance().signOut() //Termina a sessão e remove o currentUser
                         navController.navigate(Routes.LOGIN) {
-                            popUpTo(0) { inclusive = true }
+                            popUpTo(0) { inclusive = true } //Limpa toda a back stack
                         }
                     }) {
                         Icon(Icons.AutoMirrored.Filled.Logout, "Logout")

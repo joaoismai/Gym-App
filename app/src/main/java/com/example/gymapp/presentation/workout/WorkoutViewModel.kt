@@ -45,4 +45,13 @@ class WorkoutViewModel(
             _uiState.value = state.copy(currentIndex = nextIndex)
         }
     }
+    //currentIndex=0, exercises.size=2
+    //nextIndex=1
+    //1 >= 2 ? não
+    //→ currentIndex passa a 1
+
+    //currentIndex=1, exercises.size=2
+    //nextIndex=2
+    //2 >= 2 ? sim
+    //→ finished=true
 }

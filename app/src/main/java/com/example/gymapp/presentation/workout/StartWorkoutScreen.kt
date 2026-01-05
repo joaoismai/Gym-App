@@ -110,7 +110,7 @@ fun StartWorkoutScreen(
 
                 // 🏋️ EXERCÍCIO ATUAL
                 else -> {
-                    val ex = uiState.exercises[uiState.currentIndex]
+                    val ex = uiState.exercises[uiState.currentIndex] // ex = exercises[1] = "Squat", exemplo
 
                     Column(
                         modifier = Modifier.fillMaxSize(),
@@ -120,7 +120,7 @@ fun StartWorkoutScreen(
                         Column {
                             // progresso
                             Text(
-                                "Exercício ${uiState.currentIndex + 1} de ${uiState.exercises.size}",
+                                "Exercício ${uiState.currentIndex + 1} de ${uiState.exercises.size}", // Exercício 1 de 2 -> Exemplo de como fica
                                 style = MaterialTheme.typography.labelLarge,
                                 color = MaterialTheme.colorScheme.primary
                             )

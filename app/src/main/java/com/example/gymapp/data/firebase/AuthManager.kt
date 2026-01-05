@@ -27,12 +27,4 @@ class AuthManager(
                 }
             }
     }
-
-    fun logout() {
-        auth.signOut()
-    }
-
-    fun isLogged(): Boolean {
-        return auth.currentUser != null
-    }
 }
